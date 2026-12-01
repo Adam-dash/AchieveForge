@@ -1,0 +1,5 @@
+customtkinter>=5.2
+psutil>=5.9
+Pillow>=9.0
+pygame>=2.5
+PyInstaller>=6.0
